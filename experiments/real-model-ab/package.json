@@ -1,0 +1,34 @@
+{
+  "name": "dsh-slime-ab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Headless real-model A/B harness comparing traditional DOM/UI tools with DSH Slime.",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./traditional": "./traditional.js",
+    "./slime": "./slime.js",
+    "./approval": "./approval.js",
+    "./catalog": "./catalog.js",
+    "./fixture": "./fixture.js",
+    "./log": "./log.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "fixture.js",
+    "log.js",
+    "traditional.js",
+    "slime.js",
+    "approval.js",
+    "catalog.js",
+    "patches"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

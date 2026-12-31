@@ -1,0 +1,50 @@
+{
+  "name": "dsh-slime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH OS-level Slime runtime and Part Contract SDK.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./notes-part": "./src/plugins/notes-part.js",
+    "./browser-part": "./src/plugins/browser-part.js",
+    "./browser-adapters": "./src/parts/browser-adapters.js",
+    "./event-store": "./src/event-store.js",
+    "./run-journal": "./src/run-journal.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "src",
+    "spec/part-manifest.schema.json"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "smoke:cdp": "node scripts/cdp-smoke.mjs",
+    "compare:modes": "node scripts/compare-modes.mjs",
+    "compare:cdp": "node scripts/compare-cdp.mjs",
+    "compare:real": "node scripts/compare-real-model.mjs"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+- insert:
+    - id: ab-approval
+      name: dsh-slime-ab/approval
+    - id: ab-traditional
+      name: dsh-slime-ab/traditional
+    - id: ab-slime
+      name: dsh-slime-ab/slime

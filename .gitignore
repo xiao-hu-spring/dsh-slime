@@ -1,0 +1,19 @@
+# Local experiment outputs and internal working documents
+/reports/
+/.box-agent/
+/docs/06-comparison.md
+/docs/07-long-task-test.md
+
+# Local credentials and runtime state
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.jsonl
+
+# Build and editor artifacts
+node_modules/
+coverage/
+.DS_Store
+Thumbs.db

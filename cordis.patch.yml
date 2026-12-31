@@ -1,0 +1,7 @@
+- insert:
+    - id: slime
+      name: dsh-slime
+    - id: slime-part-notes
+      name: dsh-slime/notes-part
+    - id: slime-part-browser
+      name: dsh-slime/browser-part
